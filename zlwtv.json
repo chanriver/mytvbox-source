@@ -12,6 +12,15 @@
       "changeable": 0
     },
     {
+  "key": "myemby",
+  "name": "我的Emby",
+  "type": 1,
+  "api": "https://emby.361026.xyz/api.php/provide/vod",
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1
+},
+    {
       "key": "quark_self",
       "name": "☁️ 我的夸克",
       "type": 3,
