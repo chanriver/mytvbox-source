@@ -4,7 +4,7 @@
     {
       "key": "demo_cms",
       "name": "飘零影院资源站",
-      "type": 1,
+      "type": 3,
       "api": "https://p2100.net/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
