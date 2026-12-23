@@ -1,0 +1,22 @@
+{
+  "wallpaper": "https://imgbed.361026.xyz/file/个人专用图床/1792569496802_白发_少女.jpg",
+  "sites": [
+    {
+      "key": "demo_cms",
+      "name": "飘零影院资源站",
+      "type": 1,
+      "api": "https://p2100.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ],
+  "parses": [],
+  "lives": [
+    {
+      "name": "CCTV1",
+      "type": 0,
+      "url": "http://120.76.248.139/live/bfgd/4200000489.m3u8"
+    }
+  ]
+}
